@@ -1,11 +1,13 @@
 function calcAverageCalories(days) {
     let result = 0;
-    let avgCalories = Object.values(days)
 
-    for (const day of avgCalories) {
-        result += day
+    for (const day of days) {
+        result += day.calories
     }
-    return result
+    if (result === 0) {
+            return result
+        }
+    return result / days.length
 }
 
 console.log(
