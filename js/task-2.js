@@ -4,8 +4,8 @@ function calcAverageCalories(days) {
     for (const day of days) {
         result += day.calories
     }
-    if (result === 0) {
-            return result
+    if (days.length === 0) {
+            return 0
         }
     return result / days.length
 }
